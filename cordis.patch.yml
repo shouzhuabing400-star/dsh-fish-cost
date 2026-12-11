@@ -1,0 +1,8 @@
+# dsh-fish-cost bundle patch.
+#
+# Listed in the profile's `dsh.profile.bundles`, this row mounts the package as
+# a Host plugin. The Host half is empty; the Client half (./client, platform
+# "web") renders the per-turn cost into `conversation.chat.turnTail`.
+- insert:
+    - id: dsh-fish-cost
+      name: 'dsh-fish-cost'
